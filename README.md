@@ -5,7 +5,7 @@
 
 This repository contains a single `commands.bash` file that collects the exact shell commands needed to perform the Wazuh Proof-of-Concept described in the Wazuh documentation: **Blocking a known malicious actor (IP reputation + Active Response)**. The commands are grouped by role/host so you can copy & paste them into the appropriate machine's terminal.
 
-Source: Wazuh Documentation — Blocking a known malicious actor (IP reputation + Active Response). :contentReference[oaicite:3]{index=3}
+Source: Wazuh Documentation — Blocking a known malicious actor (IP reputation + Active Response).
 
 ## Files
 - `commands.txt` — copy/paste command list for:
