@@ -1,5 +1,8 @@
 # Wazuh PoC - Block a Malicious IP (Commands)
 
+## Description
+  This project involves the deployment of a Wazuh SIEM server to monitor and protect a web application hosted on an Apache server. A Wazuh agent will be installed on the Apache server to collect logs, detect anomalies, and forward security events to the SIEM. As part of the proof of concept (POC), the setup will be tested by simulating malicious activity from a specific IP address. The system will be validated by demonstrating automatic detection and blocking of the malicious IP, showcasing Wazuh’s intrusion detection and prevention capabilities.
+
 This repository contains a single `commands.bash` file that collects the exact shell commands needed to perform the Wazuh Proof-of-Concept described in the Wazuh documentation: **Blocking a known malicious actor (IP reputation + Active Response)**. The commands are grouped by role/host so you can copy & paste them into the appropriate machine's terminal.
 
 Source: Wazuh Documentation — Blocking a known malicious actor (IP reputation + Active Response). :contentReference[oaicite:3]{index=3}
